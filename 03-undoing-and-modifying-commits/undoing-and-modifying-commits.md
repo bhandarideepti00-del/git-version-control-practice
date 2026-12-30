@@ -61,8 +61,36 @@ git revert commit-id
 ### Explanation
 Git revert creates a new commit that reverses the changes introduced by an earlier commit. Unlike reset, it preserves the existing commit history.
 
-### Practical Implementation
+### Practical Implementation and Resulta
 Identified a previous commit and used Git revert to create a new commit that reversed its changes.
+
+The following Git operations were performed using separate practice files.
+
+### Git Restore
+Modified a committed file and used `git restore` to discard the unstaged changes.
+
+### Git Reset
+Practised all three reset modes:
+
+- **Soft reset:** Undid the latest commit while keeping the file staged.
+- **Mixed reset:** Undid the commit and moved the file out of the staging area.
+- **Hard reset:** Removed the practice commit and discarded the associated file.
+
+### Git Revert
+Created a practice commit and reversed it using `git revert`.
+
+The original commit remained in the repository history, while Git generated a new commit to reverse its changes.
+
+### Git Commit Amend
+Created a practice commit and modified its commit message using `git commit --amend -m`.
+
+Verified that the latest commit was replaced with an updated commit.
+
+### Observation
+Successfully practised different methods of undoing and modifying changes in Git. Understood the difference between resetting repository history and reverting changes through a new commit.
+
+## Conclusion
+These practical exercises demonstrated how Git helps developers manage mistakes, recover previous file states, undo commits, and correct commit messages while maintaining a reliable project history.
 
 ### Observation
 The original commit remained in the history, and a new commit recorded the reversal.
