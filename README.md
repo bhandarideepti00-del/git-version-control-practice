@@ -25,3 +25,9 @@ control concepts through the Udacity course.
 To develop practical knowledge of version control
 and understand how Git helps manage changes,
 collaboration, and software development.
+
+## Practical Learning
+
+This repository includes hands-on exercises
+to understand Git commands, version control,
+branch management, and collaboration workflows.
