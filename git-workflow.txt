@@ -1,0 +1,7 @@
+Git Workflow Practice
+
+1. Create a repository.
+2. Create a feature branch.
+3. Make changes independently.
+4. Commit the changes.
+5. Merge the feature branch into main.
