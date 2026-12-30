@@ -112,6 +112,40 @@ The developer must manually decide which changes to keep, edit the file, and rem
 ### Practical Implementation
 Created conflicting changes in two branches, attempted to merge them, and resolved the conflict manually.
 
+### Actual Practical Exercise
+
+**File used:** `02-branching-and-merging/conflict-demo.txt`
+
+Created two branches with different modifications to the same line:
+
+- **Main branch:** `Current status: Updates from main branch`
+- **Feature branch:** `Current status: Updated from feature branch`
+
+Attempted to merge the feature branch into main. Git detected a conflict because both branches modified the same line differently.
+
+Resolved the conflict manually with the following final content:
+
+```text
+Git Merge Conflict Demonstration
+
+Current status: Conflict resolved after reviewing both branch changes.
+```
+
+**Commands executed:**
+
+```bash
+git switch main
+git merge feature/conflict-resolution
+git status
+git add 02-branching-and-merging/conflict-demo.txt
+git commit -m "Resolve merge conflict between main and feature branch"
+git push
+```
+
+**Result:** Successfully resolved the merge conflict and pushed the merge commit to GitHub.
+
+**Commit evidence:** `8a8932f` – Resolve merge conflict between main and feature branch.
+
 ### Observation
 Successfully resolved the conflict and completed the merge.
 
